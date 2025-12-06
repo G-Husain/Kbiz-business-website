@@ -1,0 +1,488 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+
+    overflow-x: hidden; 
+    scroll-behavior: smooth;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#header{
+    /* border: 2px solid black; */
+    width: 100%;
+    height: 130px;
+    position: sticky;
+    top: -50.5px;
+    opacity: 1000;
+    z-index: 1000;
+    background-color: white;
+}
+#header_child1{
+    /* border: 2px solid black; */
+    width: 100%;
+    height: 50.5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #0A1B4C;
+    color: white;
+
+}
+#child1_inner1{
+    /* border: 2px solid rebeccapurple; */
+    width: max-content;
+    height: 20px;
+    display: flex;
+   
+}
+.headertop{
+    /* border: 2px solid black; */
+    height: 100%;
+    display: flex;
+}
+#top1{
+     padding-right:20px ;
+ border-right: 1px solid white;
+}
+#top2{
+    padding-left: 20px;
+}
+.headertop p{
+    opacity: 0.8;
+}
+
+#child2_inner2{
+    display: flex;
+}
+#emaiLogo_box{
+    border-right: 1px solid white;
+    padding-right: 20px;
+}
+
+#media_icon{
+padding-left: 20px;
+}
+
+#header_child2{
+    /* border: 2px solid black; */
+    width: 100%;
+    height: 77px;
+    display: flex; justify-content: space-around;
+}
+
+
+
+/* --- Global Reset & Utilities --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #253461;
+}
+
+ul {
+    list-style: none;
+}
+
+/* --- Header Structure --- */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex; /* Flexbox for horizontal arrangement */
+    justify-content: space-between; /* Space out logo, nav, and tools */
+    align-items: center;
+    height: 78px; /* Define header height */
+    background-color: var(--bg-white);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    position: relative; 
+    z-index: 100; /* Ensure header is on top */
+}
+
+/* --- Logo Styling (For Image) --- */
+
+
+
+.logo img {
+    /* Set logo height to fit the header (Adjust max-height as needed) */
+    max-height: 55px; 
+    width: auto;
+    display: block;
+}
+
+/* --- Navigation Menu Styling --- */
+
+.main-nav .nav-list {
+    display: flex;
+    align-items: center;
+}
+
+.nav-item {
+    margin-left: 25px;
+    position: relative; /* Crucial for positioning the dropdown */
+}
+
+.nav-item a {
+    display: block;
+    padding: 10px 0;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-item a:hover {
+    color:palevioletred;
+}
+
+/* Icon (Caret) Styling and Transition */
+.nav-item a i {
+    margin-left: 5px;
+    font-size: 10px;
+}
+
+/* **Icon Rotation on Hover** */
+.nav-item:hover > a i {
+    transform: rotate(180deg);
+}
+
+/* --- Dropdown Menu Styling (The 'related box bottom') --- */
+
+.dropdown-menu {
+    display: none; /* Hidden by default */
+    /* border: 2px solid  black; */
+    position: absolute;
+    /* top: 100%; Position directly below the parent link */
+    left: -25px;
+    width: fit-content;;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-top: 3px solid var(--primary-color);
+    padding: 10px 0;
+    z-index: 20; 
+    transition: transform o;
+}
+
+.dropdown-menu li a {
+    padding: 10px 20px;
+    font-size: 15px;
+    white-space: nowrap; 
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dropdown-menu li a:hover {
+   
+    color:palevioletred;
+}
+
+/* Show Dropdown on Parent Hover */
+.nav-item:hover .dropdown-menu {
+    display: block; 
+}
+
+/* --- Search and Button Styling --- */
+
+.header-tools {
+    display: flex;
+    align-items: center;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+    padding: 5px 0;
+    border-bottom: 1px solid #ddd; 
+}
+
+.search-box i {
+    margin-right: 5px;
+    font-size: 16px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    font-size: 14px;
+    width: 100px; /* Default width */
+}
+
+/* Primary Button Styling */
+.btn-primary {
+    background-color: #F84E77;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #e0456d; /* Darker pink on hover */
+}
+
+/* Hide container by default */
+ #element_container {
+    display: none;
+    /* border: 2px solid black; */
+    width: max-content;
+    height: auto;
+    position: absolute;
+    right: -621px;
+    background: white;
+    padding: 20px;
+    z-index: 999;
+    gap: 250px;
+    flex-wrap: nowrap; 
+}
+
+/* SHOW on hover */
+.nav-item:hover #element_container{
+    display: flex;
+}
+
+ul li:hover{
+color: #e0456d;
+} 
+
+
+/* =====Hero Section is started here======= */
+
+
+#hero_section{
+    /* border: 2px solid black; */
+    widows: 100%;
+    height: 700px;
+    background-image: url(./images/background\ image.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: space-around;
+    align-items:center;
+}
+#hero_child1{
+    /* border: 2px solid black; */
+  max-width: max-content;
+}
+#hero_child1 h2{
+    font-size: 70px;
+    color: white;
+}
+#hero_child1 p{
+    color: white;
+    font-size: 20px;
+    line-height: 30px;
+}
+#hero_circle{
+    width: 200px;
+    height: 200px;
+    position: relative;
+    left: 110px;
+    border-radius: 50%;
+    border-top: 1px solid black;
+    border-left: 1px solid  palevioletred;
+        border-right: 1px solid palevioletred;
+            border-bottom: 1px solid  palevioletred;
+            display: flex;
+            justify-content: center;
+            align-items: center; 
+              animation: myanimation 8s linear infinite;
+  
+
+}
+
+@keyframes myanimation{
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+#circle_parent i {
+    font-size: 35px;
+    position: absolute;
+    bottom: 80px;
+    left: 180px;
+}
+#circle_parent{
+    position: relative;
+}
+
+
+#hero_btn{
+    border: 1px solid white;
+    padding: 16px 25px;
+    background-color: transparent;
+    color: white;
+    font-size: 17px;
+}
+/* ===modern business started here==== */
+
+#M_B_section{
+/* border: 2px solid black; */
+width: 100%;
+padding-bottom: 20px;
+padding-top: 100px;
+}
+
+#MB_headingBox{
+    width:100%;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    padding:20px 188px;
+}
+
+#MB_headingBox h2{
+    font-size: 40px;
+    color: #0D1E50;
+}
+
+#MB_inner{
+    width: max-content;
+}
+#MB_headingBox h5{
+    color:#F84E77 ;
+}
+#MB_btn{
+    border: 2px solid #F84E77;
+    width: 140px;
+    height: 40px;
+    color: #e0456d;
+    background-color: white;
+}
+
+#MB_Container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.B_Same_box{
+    margin-top: 70px;
+   border-top: 1px solid rgba(0, 0, 0,0.2);
+   border-right: 1px solid rgba(0, 0, 0,0.2);
+    width:290px;
+    height: 350px;
+    padding: 20px 20px;
+}
+#MB_Container .B_Same_box:nth-child(4){
+    border-right:none;
+}
+
+.B_Same_box img{
+    width: 60px;
+    height:auto;
+}
+.B_Same_box h3{
+    font-size: 20px;
+}
+.B_Samebtn{
+    border: 1px solid rgba(0, 0, 0,0.4);
+    background-color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+#about_section{
+    /* border: 2px solid black; */
+   margin-top: 80px;
+    width: 100%;
+    padding-bottom:100px ;
+}
+
+#aboutContainer{
+    /* border: 2px solid black; */
+    width: 100%;
+    max-height: 700px;
+    display: flex;
+    justify-content: center;
+    gap: 130px;
+}
+#aboutContainer #image_box{
+    /* border: 2px solid black; */
+    max-width: 500px;
+    padding: 0 20px;
+}
+
+#aboutContainer #image_box img{
+    width: 100%;
+}
+#img_overflow{
+    /* border: 2px solid black; */
+    background-color: #F84E77;
+    position: relative;
+    bottom: 380px;
+    right: 110px;
+    width: 250px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+#img_overflow h2{
+    font-size: 80px;
+}
+
+
+#about_container{
+    /* border: 2px solid black; */
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#about_container h6{
+    font-size: 20px;
+}
+#about_container #head6{
+    font-size: 20px;
+    color: #F84E77;
+    font-weight: lighter;
+}
+
+#about_container h2{
+    font-size: 50px;
+    color: #0D1E50;
+}
+#about_conunter{
+    width: 100%;
+    display: flex;
+    /* gap: 30px; */
+}
+
+#about_container .counter{
+    /* border: 2px solid black; */
+    padding: 10px 3px;
+}
+.counter span{
+    font-size: 70px;
+    color: #11ABA0;
+}
+#aboutContainer button{
+padding: 16px 20px;
+width: max-content;
+font-size: 15px;
+background-color: #F84E77;
+color: white;
+border: none;
+}
+
+#caseStudy_section{
+    border: 2px solid black;
+    width: 100%;
+    height: 1000px;
+}
